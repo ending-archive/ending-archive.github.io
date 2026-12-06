@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "version": "1",
     "author": "Mira Okafor",
     "added": "2026-03-03",
     "title": "The Lantern Keeper",
@@ -9,6 +10,7 @@
   },
   {
     "id": 2,
+    "version": "1",
     "author": "Elias Verne",
     "added": "2026-03-18",
     "title": "Notes from a Quiet Harbor",
@@ -17,6 +19,7 @@
   },
   {
     "id": 3,
+    "version": "1",
     "author": "Priya Nandakumar",
     "added": "2026-04-02",
     "title": "A Field Guide to Small Wonders",
@@ -25,6 +28,7 @@
   },
   {
     "id": 4,
+    "version": "1",
     "author": "Tomas Reyes",
     "added": "2026-04-21",
     "title": "The Clockmaker's Daughter",
@@ -33,6 +37,7 @@
   },
   {
     "id": 5,
+    "version": "1",
     "author": "Anonymous",
     "added": "2026-05-05",
     "title": "Letters to Nowhere",
@@ -41,6 +46,7 @@
   },
   {
     "id": 6,
+    "version": "1",
     "author": "Hana Fujimori",
     "added": "2026-05-19",
     "title": "Seven Short Tales",
@@ -49,6 +55,7 @@
   },
   {
     "id": 7,
+    "version": "1",
     "author": "J. A. Whitlock",
     "added": "2026-06-07",
     "title": "Dust and Starlight",
@@ -57,6 +64,7 @@
   },
   {
     "id": 8,
+    "version": "1",
     "author": "Lucia Marenco",
     "added": "2026-06-24",
     "title": "Poems for Rainy Days",
@@ -65,6 +73,7 @@
   },
   {
     "id": 9,
+    "version": "1",
     "author": "Various Authors",
     "added": "2026-07-12",
     "title": "Unicode Garden",
@@ -73,6 +82,7 @@
   },
   {
     "id": 10,
+    "version": "1",
     "author": "Test Suite",
     "added": "2026-08-01",
     "title": "The Very Long Book",
