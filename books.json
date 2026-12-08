@@ -88,5 +88,23 @@
     "title": "The Very Long Book",
     "cover": "covers/sample-cover-10.webp",
     "file": "books/sample-book-10.txt"
-  }
+  },
+  {
+    "id": 11,
+    "version": "1",
+    "author": "unknown",
+    "added": "2026-12-01",
+    "title": "Sample 1",
+    "cover": "covers/sample-1.webp",
+    "file": "books/sample1.pdf"
+  },
+  {
+    "id": 12,
+    "version": "1",
+    "author": "unknown",
+    "added": "2026-12-03",
+    "title": "Sample 2",
+    "cover": "covers/sample-2.webp",
+    "file": "books/sample2.pdf"
+  }  
 ]
